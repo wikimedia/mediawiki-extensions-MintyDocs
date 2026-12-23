@@ -1,11 +1,49 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"mintydocs-desc": "ہلکا دستاویزات سسٹم",
+	"action-mintydocs-administer": "سارے MintyDocs پروڈکٹ صفحے سنبھالو",
+	"right-mintydocs-administer": "سارے MintyDocs مصنوعات دے صفحے سنبھالو",
+	"action-mintydocs-edit": "سارے MintyDocs صفحے سودھو",
+	"right-mintydocs-edit": "سارے MintyDocs صفحے ترمیم کرو",
+	"right-mintydocs-editlive": "اوہ MintyDocs صفحے ترمیم کرو جیڑھاں دا متعلقہ مسودہ صفحہ موجود ہے",
+	"action-mintydocs-editlive": "اوہ MintyDocs صفحے سودھو جیہناں دا متعلقہ مسودہ صفحہ ہے",
+	"mintydocs-noparentpage": "غلطی: ہر $1 صفحہ ذیلی صفحہ ہووݨا چاہیدا ہے۔",
+	"mintydocs-invalidparentpage": "غلطی: صفحہ \"$1\" $2 صفحہ ہووݨا چاہیدا ہے۔",
+	"mintydocs-product-versionlist": "ایں نسخے دی دستاویزات ݙیکھݨ کیتے اڳلے وچوں کہیں تے کلک کرو:",
+	"mintydocs-version-desc": "ایہ $2 دے نسخہ $1 دی دستاویزات ہے۔",
+	"mintydocs-version-manuallist": "ایں نسخے کیتے رہنما ایہ ہن:",
+	"mintydocs-manual-desc": "ایہ رہنما $2 دے نسخہ $1 کیتے ہے۔",
+	"mintydocs-manual-otherversions": "ٻیاں نسخیاں کیتے ایہ رہنما پڑھو:",
 	"mintydocs-manual-contents": "شامل حصے",
+	"mintydocs-topic-desc": "ایہ موضوع $3 دے نسخہ $2 کیتے کتابچہ $1 دا حصہ ہے۔",
+	"mintydocs-topic-otherversions": "ٻیاں نسخیاں کیتے ایہ موضوع پڑھو:",
+	"mintydocspublish": "MintyDocs مواد شائع کرو",
 	"mintydocs-publish-button": "شائع کرو",
+	"mintydocs-publish-singlepage": "ایہ مسودہ صفحہ شائع کرو؟",
+	"mintydocs-publish-success": "ہیٹھ صفحے بݨائے یا بدلائے ویسن: $1۔",
+	"mintydocs-publish-editsummary": "شائع کیتا",
+	"mintydocscreatedraft": "MintyDocs مسودہ صفحہ بݨاوو",
+	"mintydocs-createdraft-button": "مسودہ بݨاوو",
+	"mintydocs-createdraft-singlepage": "مسودہ صفحہ بݨاوو؟",
+	"mintydocs-createdraft-success": "اڳلے مسودہ صفحے بݨائے ویسن: $1۔",
+	"mintydocs-createdraft-editsummary": "مسودہ بݨایا",
+	"mintydocscopy": "MintyDocs مواد نقل کرو",
 	"mintydocs-copy-button": "نقل کرو",
-	"mintydocs-tocinput-rename": "نواں ناں رکھو"
+	"mintydocs-copy-singlepage": "ایہ صفحہ نقل کرو؟",
+	"mintydocs-copy-success": "اڳلے صفحے نقل تھی ویسن: $1۔",
+	"mintydocs-copy-editsummary": "رہنما نقل کیتا",
+	"mintydocsdelete": "MintyDocs مواد مٹاوو",
+	"mintydocs-delete-success": "صفحے مٹا ݙتے ویسن۔",
+	"mintydocs-delete-deletionreason": "رہنما مٹاوو",
+	"mintydocs-tocinput-rename": "نواں ناں رکھو",
+	"mintydocs-tocinput-changetype": "قسم تبدیل کرو",
+	"mintydocs-tocinput-addentry": "اندراج شامل کرو",
+	"apihelp-mintydocspublish-summary": "MintyDocs صفحہ مسودہ ناں تھاں توں مرکزی ناں تھاں وچ نقل کرکے شائع کریندی ہے۔",
+	"apihelp-mintydocspublish-param-title": "",
+	"apihelp-mintydocspublish-example-title": "صفحہ Draft:ABC123 دا مواد صفحہ ABC123 تے نقل کرو"
 }
